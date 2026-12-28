@@ -1,536 +1,86 @@
 <!DOCTYPE html>
-<html lang="es-CL" data-tema="negro">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0E0E0E">
-<title>Scale Studio | Marketing y automatización IA</title>
+<html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scale Studio | Marketing y automatización IA</title><meta name="theme-color" content="#000000"><link rel="canonical" href="https://scalestudio.cl/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cpath d='M32 13 53 51H41L32 34 23 51H11Z' fill='%23E8794C'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:url" content="https://scalestudio.cl/"><meta property="og:title" content="Scale Studio | Marketing y automatización IA"><meta property="og:description" content="Asistentes con IA, campañas en Meta y marca personal para negocios en Chile."><meta property="og:image" content="https://scalestudio.cl/media/og-scalestudio-4.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="media/isla.jpg">
 <meta name="description" content="Asistentes con IA, campañas en Meta y marca personal para negocios en Chile.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-<link rel="preload" as="video" href="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260514_135830_bb6491d1-9b66-4aec-9722-13b4dfe3fb46.mp4">
-<style>
-  :root{
-    --ease:cubic-bezier(.22,1,.36,1); --pad:32px; --acc:#C4572E;
-    /* Crema (colores de marca Scale Studio) */
-    --ink:#121417; --on-ink:#fff; --gray:#F4EEE6; --mid:#5d5852; --soft:#3d3934; --muted:#8a8178;
-    --line:rgba(18,20,23,.14); --nav-solid:rgba(244,238,230,.86);
-    --vid:sepia(.3) saturate(1.15) hue-rotate(-6deg) brightness(1.04);
-    --h1-acc:var(--acc);
-    --fallback:radial-gradient(circle at 55% 45%,#e9dccb 0%,#b9ab9b 45%,#7e7368 100%) fixed;
-  }
-  html[data-tema="negro"]{
-    --ink:#F3F1EC; --on-ink:#121417; --gray:#0F0F10; --mid:#B9B4AD; --soft:#CFCAC3; --muted:#8b8680;
-    --line:rgba(255,255,255,.14); --nav-solid:rgba(15,15,16,.82);
-    --vid:brightness(.62) contrast(1.12) saturate(1.1);
-    --h1-acc:#E07A52;
-    --fallback:radial-gradient(circle at 55% 45%,#5a4a3c 0%,#2a2420 50%,#0f0f10 100%) fixed;
-  }
-  html[data-tema="gris"]{
-    --ink:#1a1a1a; --on-ink:#fff; --gray:#C5C5C5; --mid:#5a5a5a; --soft:#3a3a3a; --muted:#666;
-    --line:rgba(0,0,0,.18); --nav-solid:rgba(197,197,197,.82);
-    --vid:none; --h1-acc:var(--ink);
-    --fallback:radial-gradient(circle at 55% 45%,#e6e6e6 0%,#b4b4b4 50%,#7d7d7d 100%) fixed;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Helvetica Neue','Inter Tight',Helvetica,Arial,sans-serif;color:var(--ink);background:var(--fallback);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script><style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;overflow-x:hidden}img,video{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:inherit;text-wrap:balance}p{text-wrap:pretty}ul{list-style:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:4px}section[id]{scroll-margin-top:90px}
+.logo{display:inline-flex;align-items:baseline;gap:.28em;font-family:"Inter Tight",sans-serif;font-weight:700;letter-spacing:-.01em;font-size:20px;white-space:nowrap}
+.logo .lw{display:inline-flex;align-items:baseline}.logo svg{height:.72em;width:.8em;fill:var(--acc);margin:0 .03em}.logo .ls{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:1.08em}
+.draft{position:fixed;right:12px;bottom:12px;z-index:90;background:#FFE36B;color:#111;font:600 11px/1 "Inter Tight",sans-serif;padding:8px 12px;border-radius:99px;pointer-events:none}
+.mbtn{display:none}.sheet{position:fixed;inset:0;z-index:80;visibility:hidden;opacity:0;transition:opacity .3s,visibility 0s .4s}.sheet.on{visibility:visible;opacity:1;transition:opacity .3s}
+.sheet .sh-in{position:absolute;left:10px;right:10px;bottom:10px;border-radius:22px;padding:26px 24px 24px;transform:translateY(110%);transition:transform .5s cubic-bezier(.32,.72,0,1);display:flex;flex-direction:column;gap:4px}
+.sheet.on .sh-in{transform:none}.sheet a:not(.btn){font-size:28px;line-height:1;padding:12px 0;letter-spacing:-.02em}.sheet .btn{margin-top:16px;justify-content:center}.sheet .x{align-self:flex-end;padding:10px;margin:-10px -8px 0 0;font-size:15px}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.16,1,.3,1) var(--d,0s),transform .9s cubic-bezier(.16,1,.3,1) var(--d,0s)}.js .rv.on{opacity:1;transform:none}
+.js .sp>span{display:inline-block;opacity:0;transform:var(--from,translateY(.5em));filter:var(--blur,none);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1),filter .8s;transition-delay:calc(var(--i)*70ms + var(--d,0s))}.js .sp.on>span{opacity:1;transform:none;filter:none}
+.chat{width:100%;max-width:410px;border-radius:24px;padding:18px;font-size:15px;line-height:1.4;display:flex;flex-direction:column;gap:9px}
+.ch-top{display:flex;justify-content:space-between;font-size:13px;padding-bottom:10px}.m{padding:10px 14px;border-radius:18px;max-width:84%}.m.in{align-self:flex-start;border-bottom-left-radius:5px}.m.out{align-self:flex-end;border-bottom-right-radius:5px}
+.ok{align-self:center;display:flex;gap:7px;align-items:center;font-weight:600;font-size:14px;padding:8px 14px;border-radius:99px;margin-top:4px}.ok svg{width:15px;fill:none;stroke:currentColor;stroke-width:2.2}.chat small{text-align:center;font-size:12px;opacity:.7}
+.js .chat>.m,.js .chat>.ok{opacity:0;transform:translateY(10px) scale(.97);transition:all .5s cubic-bezier(.16,1,.3,1)}.js .chat.on>:nth-child(2){transition-delay:.5s}.js .chat.on>:nth-child(3){transition-delay:1.4s}.js .chat.on>:nth-child(4){transition-delay:2.4s}.js .chat.on>:nth-child(5){transition-delay:3.2s}.js .chat.on>:nth-child(6){transition-delay:4s}.js .chat.on>*{opacity:1;transform:none}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-size:clamp(18px,1.5vw,21px)}summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:14px;height:14px;position:relative}summary i:before,summary i:after{content:"";position:absolute;left:0;right:0;top:6px;height:1.6px;background:currentColor;transition:transform .35s}summary i:after{transform:rotate(90deg)}details[open] summary i:after{transform:none}details p{padding:0 40px 26px 0;max-width:62ch;line-height:1.6}
+@media(max-width:860px){.mbtn{display:inline-flex}.deskl{display:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv,.js .sp>span,.js .chat>*{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
 
-  /* Animación de entrada (FadeUp del template) */
-  .fu{opacity:0;transform:translateY(var(--y,24px));transition:opacity var(--d,.7s) var(--ease) var(--delay,0s),transform var(--d,.7s) var(--ease) var(--delay,0s)}
-  .fu.in{opacity:1;transform:none}
-  /* La portada se ve apenas abre: entrada corta en CSS que parte ya legible */
-  nav .fu,.hero .fu{opacity:1;transform:none;transition:none;animation:fuIn .8s var(--ease) var(--delay,0s) both}
-  @keyframes fuIn{from{opacity:.35;transform:translateY(14px)}to{opacity:1;transform:none}}
-  .hero-bottom{text-shadow:0 1px 14px rgba(0,0,0,.45)}
-  @media (prefers-reduced-motion:reduce){.fu{opacity:1;transform:none;transition:none;animation:none}}
-
-  /* Etiqueta de borrador */
-  .draft{position:fixed;top:64px;right:16px;z-index:20;background:#ffe14d;color:#1a1a1a;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
-
-  /* Video fijo de fondo */
-  .bg-video{position:fixed;inset:0;width:100%;height:100vh;object-fit:cover;z-index:0;background:transparent;filter:var(--vid)}
-
-  /* Barra de arriba */
-  nav{color:var(--ink);position:fixed;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:20px var(--pad);border-bottom:1px solid var(--line);transition:background .4s var(--ease),backdrop-filter .4s}
-  nav.solid{background:var(--nav-solid);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-  .brand{display:inline-flex;align-items:baseline;gap:6px;color:var(--ink);line-height:1}
-  .brand .lw{font-family:'Inter Tight',Inter,sans-serif;font-size:20px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
-  .brand .lw svg{width:19px;height:16px;margin:0 1px .6px;fill:#C4572E;vertical-align:baseline}
-  .brand .ls{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:19px;font-weight:400}
-  .nav-links{display:flex;gap:48px}
-  .nav-links a,.nav-right a{font-size:11px;letter-spacing:.06em;text-transform:uppercase;transition:opacity .2s}
-  .nav-links a:hover,.nav-right a:hover{opacity:.6}
-  .nav-right{display:flex;gap:28px}
-
-  /* Botones */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:9999px;padding:12px 36px;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);transition:background .25s,color .25s,transform .25s var(--ease);white-space:nowrap}
-  .btn-primary{background:var(--ink);color:var(--on-ink)}
-  .btn-primary:hover{transform:translateY(-2px)}
-  .btn-secondary{background:transparent;color:var(--ink)}
-  .btn-secondary:hover{background:var(--ink);color:var(--on-ink)}
-  .btn-light{background:#fff;color:var(--ink);border-color:#fff}
-  .btn-light:hover{transform:translateY(-2px)}
-
-  .counter{font-size:11px;letter-spacing:.08em;color:var(--muted)}
-  .h-big{font-size:clamp(26px,3vw,42px);font-weight:700;line-height:1.05;letter-spacing:-.01em;text-transform:uppercase}
-  .words{display:flex;flex-wrap:wrap;gap:0 .25em}
-
-  /* 1. Portada */
-  .hero{position:relative;z-index:1;height:100vh;height:100svh}
-  .hero-top{position:absolute;top:0;left:0;right:0;min-height:48%;background:var(--gray);color:var(--ink);transition:background .5s;display:flex;flex-direction:column;padding-top:70px}
-  .hero-inner{flex:1;display:flex;align-items:flex-end;padding:0 var(--pad) 24px}
-  .hero-row{display:flex;align-items:stretch;width:100%;gap:48px}
-  .hero-left{width:32%;display:flex;flex-direction:column;justify-content:space-between;gap:80px}
-  .hero-right{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:80px}
-  .hero h1{white-space:pre-line}
-  .hero h1 em{font-style:normal;color:var(--h1-acc)}
-  /* Título del inicio: cada palabra sube desde atrás de su línea (mismo movimiento que los títulos del template) */
-  .hero .hero-title{white-space:normal;font-size:clamp(28px,3.4vw,48px);line-height:1.02}
-  .hero-title .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
-  .hero-title .w{display:inline-block;transform:translateY(110%);animation:wUp 1s var(--ease) calc(.15s + var(--i) * .09s) both}
-  .hero-title .acc{margin-top:.04em}
-  .hero-title .acc .w{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;font-size:1.22em;line-height:.95;color:var(--h1-acc);background:linear-gradient(100deg,var(--h1-acc) 0%,var(--h1-acc) 42%,#FFD9C7 50%,var(--h1-acc) 58%,var(--h1-acc) 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:wUp 1s var(--ease) calc(.15s + var(--i) * .09s) both,shine 1.6s ease 1.7s both}
-  @keyframes wUp{from{transform:translateY(110%)}to{transform:none}}
-  @keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
-  .hero-lead{font-size:18px;line-height:1.6;color:var(--mid);max-width:380px}
-  .hero-lead strong{color:var(--ink);font-weight:500}
-  .hero-btns{display:flex;gap:10px;flex-wrap:wrap}
-  /* Botones del inicio */
-  .hero-btns .btn{min-height:50px;font-weight:600;letter-spacing:.1em}
-  .hero-btns .btn-go{position:relative;overflow:hidden;padding:7px 7px 7px 26px;gap:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-  .btn-go i{width:36px;height:36px;border-radius:50%;background:var(--h1-acc);display:grid;place-items:center;flex:none;transition:transform .45s var(--ease)}
-  .btn-go svg,.btn-ghost svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  .btn-go i svg{stroke:#fff}
-  .btn-go:hover i{transform:rotate(-45deg)}
-  .btn-go::after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:35%;background:linear-gradient(100deg,transparent,rgba(224,122,82,.22),transparent);transform:skewX(-20deg);animation:sweep 4.5s ease 2.6s infinite;pointer-events:none}
-  @keyframes sweep{0%{left:-45%}28%,100%{left:125%}}
-  .hero-btns .btn-ghost{padding:12px 26px;gap:10px;border-color:var(--line);background:rgba(255,255,255,.03);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-  .btn-ghost:hover{border-color:var(--ink)}
-  .btn-ghost svg{transition:transform .35s var(--ease)}
-  .btn-ghost:hover svg{transform:translateY(3px)}
-  @media (prefers-reduced-motion:reduce){.hero-title .w,.hero-title .acc .w{animation:none;transform:none;background-position:0 0}.btn-go::after{animation:none;display:none}}
-  .hero-bottom{position:absolute;bottom:18%;left:var(--pad);max-width:280px;font-size:14px;line-height:1.65;color:rgba(255,255,255,.92)}
-  .crew{position:absolute;right:var(--pad);bottom:6vh;width:min(33vw,500px);display:grid;grid-template-columns:1.55fr 1fr;gap:14px;z-index:2}
-  .crew figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);background:#9a9a9a}
-  .crew img{width:100%;height:100%;object-fit:cover}
-  .crew .c-big{grid-row:span 2;aspect-ratio:4/5;rotate:-2deg}
-  .crew .c-sm{aspect-ratio:1/1;rotate:1.5deg}
-  .crew .c-sm + .c-sm{rotate:-1deg}
-  .crew figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:#121417;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15)}
-  .crew figcaption span{font-weight:400;color:#5d5852}
-  .crew-note{grid-column:1 / -1;justify-self:end;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.9);text-shadow:0 1px 12px rgba(0,0,0,.45);display:flex;align-items:center;gap:8px}
-  .crew-note i{width:7px;height:7px;border-radius:50%;background:#7CFF9B;box-shadow:0 0 0 4px rgba(124,255,155,.2)}
-
-  /* 2 y 4. Frases sobre el video */
-  .statement{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:70px var(--pad) 32px}
-  .statement::before,.final::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,10,10,.62) 0%,rgba(10,10,10,.35) 45%,rgba(10,10,10,0) 80%);pointer-events:none}
-  .statement,.final{isolation:isolate;text-shadow:0 1px 18px rgba(0,0,0,.35)}
-  .statement-inner{display:flex;flex-direction:column;align-items:flex-start;max-width:760px;padding:80px 0}
-  .statement h2{color:#fff}
-  .statement p{margin-top:24px;font-size:14px;line-height:1.65;color:rgba(255,255,255,.85);max-width:300px}
-  .statement .counter{color:rgba(255,255,255,.7);margin-bottom:20px}
-
-  /* Secciones grises */
-  .gray{position:relative;z-index:2;background:var(--gray);color:var(--ink);padding:70px var(--pad) 80px}
-  .head-row{display:flex;gap:48px;align-items:flex-start;margin-bottom:32px}
-  .head-left{width:32%}
-  .head-left h2{max-width:340px}
-  .head-right{flex:1;padding-top:8px}
-  .head-right p{font-size:14px;line-height:1.65;color:var(--soft);max-width:340px}
-
-  /* Tarjetas de servicios */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;grid-auto-rows:1fr}
-  .card{border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;padding-top:16px;transition:transform .4s var(--ease),box-shadow .4s}
-  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.08)}
-  .card-media{width:100%;aspect-ratio:4/3;position:relative;overflow:hidden}
-  .card-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:var(--vid)}
-  .card-body{padding:24px 28px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
-  .tag{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .card h3{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--h1-acc)}
-  .card p{font-size:13px;line-height:1.6;color:var(--soft)}
-  .card .quote{font-size:21px;line-height:1.25;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
-  .card ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--soft)}
-  .card li::before{content:"— ";color:var(--muted)}
-  .card .more{margin-top:auto;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;display:inline-flex;gap:6px;align-items:center}
-  .card .more:hover{opacity:.6}
-
-  /* Casos */
-  /* Testimonios en cinta que se mueve sola */
-  .marquee{margin:0 calc(-1 * var(--pad));overflow:hidden;padding:8px 0 4px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-  .cases{display:flex;gap:20px;width:max-content;padding-left:var(--pad);animation:slide 70s linear infinite}
-  .marquee:hover .cases,.marquee.paused .cases{animation-play-state:paused}
-  @keyframes slide{to{transform:translateX(calc(-50% - 10px))}}
-  @media (prefers-reduced-motion:reduce){.cases{animation:none}.marquee{overflow-x:auto}}
-  .case{width:420px;flex:none;border:1px solid var(--line);border-radius:22px;padding:28px 28px 24px;display:flex;flex-direction:column;gap:16px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01));position:relative;transition:border-color .3s,transform .4s var(--ease)}
-  .case:hover{border-color:var(--h1-acc);transform:translateY(-4px)}
-  .case::before{content:"“";position:absolute;top:6px;right:22px;font-family:'Instrument Serif',Georgia,serif;font-size:96px;line-height:1;color:var(--h1-acc);opacity:.55}
-
-  .case blockquote{font-size:clamp(17px,1.5vw,21px);line-height:1.4;font-weight:500;letter-spacing:-.01em}
-  .case p{font-size:13px;line-height:1.6;color:var(--soft)}
-  .who{display:flex;align-items:center;gap:12px;margin-top:auto}
-  .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
-  .who b{display:block;font-size:13px}
-  .who span{font-size:11px;color:var(--muted);letter-spacing:.04em}
-
-  /* Pasos */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-  .step{padding:28px 28px 32px 0;display:flex;flex-direction:column;gap:12px}
-  .step + .step{padding-left:28px;border-left:1px solid var(--line)}
-  .step .num{font-size:56px;font-weight:700;letter-spacing:-.03em;line-height:1}
-  .step h3{font-size:18px;font-weight:600}
-  .step p{font-size:13px;line-height:1.6;color:var(--soft);max-width:300px}
-  .pill{align-self:flex-start;font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);border-radius:999px;padding:4px 10px}
-
-  /* Equipo */
-  .team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .member{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:4/5;background:#aaa}
-  .member img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-  .member:hover img{transform:scale(1.03)}
-  .member::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0))}
-  .member figcaption{position:absolute;left:18px;right:18px;bottom:18px;z-index:1;display:flex;flex-direction:column;gap:4px;color:#fff}
-  .member b{font-size:20px;font-weight:600}
-  .member span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
-
-  /* Preguntas */
-  .faq{border-top:1px solid var(--line)}
-  .faq details{border-bottom:1px solid var(--line)}
-  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:16px;font-weight:600}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary i{font-style:normal;font-size:20px;font-weight:400;transition:transform .3s var(--ease)}
-  .faq details[open] summary i{transform:rotate(45deg)}
-  .faq details p{font-size:14px;line-height:1.65;color:var(--soft);max-width:680px;padding:0 0 22px}
-
-  /* Cierre */
-  .final{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:120px var(--pad) 120px;color:#fff}
-  .final h2{font-size:clamp(34px,5.4vw,84px);font-weight:700;line-height:.98;letter-spacing:-.02em;text-transform:uppercase;max-width:1000px}
-  .final p{margin:28px 0 34px;font-size:15px;line-height:1.65;color:rgba(255,255,255,.85);max-width:380px}
-  .final .mini{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.8)}
-
-  footer{position:relative;z-index:2;background:#111;color:#bbb;padding:40px var(--pad);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:12px;letter-spacing:.04em}
-  footer .brand{color:#fff}
-  footer .brand .lw svg{fill:#E07A52}
-  footer nav{all:unset;display:flex;gap:22px;flex-wrap:wrap}
-  footer a:hover{color:#fff}
-
-  /* Fijos de abajo */
-  .scroll-ind{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);z-index:5;transition:opacity .4s}
-  .scroll-ind div{width:22px;height:36px;border:1.5px solid var(--ink);border-radius:11px;display:flex;justify-content:center;padding-top:6px;animation:bounce 2s ease-in-out infinite}
-  .scroll-ind i{width:3px;height:8px;background:var(--ink);border-radius:2px}
-  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
-  .float-cta{position:fixed;bottom:28px;right:28px;z-index:6;display:flex;align-items:center;gap:8px;background:#121417;color:#fff;border-radius:999px;padding:12px 18px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease)}
-  .float-cta.show{opacity:1;transform:none;pointer-events:auto}
-  .float-cta .dot{width:7px;height:7px;border-radius:50%;background:#7CFF9B;box-shadow:0 0 0 4px rgba(124,255,155,.18)}
-
-  /* Celular y tablet */
-  @media (max-width:900px){
-    :root{--pad:18px}
-    nav{padding:16px 18px}
-    .nav-links{gap:18px}
-    .nav-right{display:none}
-    .hero-row{flex-direction:column;gap:22px}
-    .hero-left,.hero-right{width:100%;gap:22px}
-    .hero-lead{font-size:16px}
-    .hero-bottom{bottom:90px;right:18px;max-width:none}
-    .hero-top{height:auto;min-height:56%}
-    .crew{left:18px;right:18px;bottom:22px;width:auto;max-width:440px;grid-template-columns:repeat(3,1fr);gap:10px}
-    .crew .c-big,.crew .c-sm{grid-row:auto;aspect-ratio:4/5}
-    .crew figcaption{left:6px;bottom:6px;padding:4px 8px;font-size:10px}
-    .crew figcaption span{display:none}
-    .crew-note{display:none}
-    .hero-bottom{bottom:clamp(170px,46vw,220px)}
-    .statement{padding:90px 18px 32px}
-    .gray{padding:90px 18px 60px}
-    .head-row{flex-direction:column;gap:16px;margin-bottom:24px}
-    .head-left{width:100%}
-    .cards,.team{grid-template-columns:1fr;gap:16px}
-    .case{width:82vw;padding:24px 22px 20px}
-    .cases{animation-duration:50s}
-    .steps{grid-template-columns:1fr}
-    .step,.step + .step{padding:24px 0;border-left:none;border-top:1px solid var(--line)}
-    .step:first-child{border-top:none}
-    .btn{padding:11px 22px;font-size:10px}
-    .float-cta{right:16px;bottom:16px}
-    .scroll-ind{display:none}
-    .member{aspect-ratio:4/4.4}
-  }
-  @media (max-width:600px){
-    .nav-links{display:none}
-    .brand{font-size:12px}
-    .hero-top{padding-top:64px}
-    .hero-btns{flex-wrap:nowrap;gap:8px}
-    .hero-btns .btn{flex:1 1 auto;min-height:46px;letter-spacing:.06em}
-    .hero-btns .btn-go{padding:6px 6px 6px 16px;gap:8px}
-    .btn-go i{width:32px;height:32px}
-    .hero-btns .btn-ghost{padding:10px 14px}
-    .btn-ghost svg{display:none}
-  }
-  /* Celulares bajos: se esconde el contador para que el inicio no choque con la frase de abajo */
-  @media (max-width:600px) and (max-height:700px){
-    .hero-left .counter{display:none}
-  }
-</style>
-</head>
-<body>
-
-
-
-<video class="bg-video" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260514_135830_bb6491d1-9b66-4aec-9722-13b4dfe3fb46.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
-
-<nav id="nav">
-  <a href="#inicio" class="brand fu" aria-label="Scale Studio, inicio"><span class="lw">SC<svg viewBox="0 0 280 252" aria-hidden="true"><path d="M140 0 L280 252 H199 L140 140 L80 252 H0 Z"/></svg>LE</span><span class="ls">Studio</span></a>
-  <div class="nav-links">
-    <a href="#servicios" class="fu" style="--delay:.05s">Servicios</a>
-    <a href="#casos" class="fu" style="--delay:.1s">Casos</a>
-    <a href="#proceso" class="fu" style="--delay:.15s">Cómo trabajamos</a>
-    <a href="#preguntas" class="fu" style="--delay:.2s">Preguntas</a>
-  </div>
-  <div class="nav-right">
-    <a href="#equipo" class="fu" style="--delay:.3s">Equipo</a>
-    <a href="https://scalestudio.zite.so" target="_blank" rel="noopener" class="fu" style="--delay:.35s">Diagnóstico ↗</a>
-  </div>
-</nav>
-
-<!-- 1. PORTADA -->
-<section class="hero" id="inicio">
-  <div class="hero-top">
-    <div class="hero-inner">
-      <div class="hero-row">
-        <div class="hero-left">
-          <h1 class="h-big hero-title"><span class="ln"><span class="w" style="--i:0">Eres</span> <span class="w" style="--i:1">bueno</span></span><span class="ln"><span class="w" style="--i:2">en</span> <span class="w" style="--i:3">lo</span> <span class="w" style="--i:4">tuyo.</span></span><span class="ln acc"><span class="w" style="--i:5.5">Que</span> <span class="w" style="--i:6.5">se</span> <span class="w" style="--i:7.5">note.</span></span></h1>
-          <span class="counter fu" style="--delay:.5s">001 / 005</span>
-        </div>
-        <div class="hero-right">
-          <p class="hero-lead fu" style="--delay:.9s">Si en redes no se nota y los mensajes quedan sin respuesta, <strong>el cliente se va con otro.</strong> Nos hacemos cargo de que te encuentren, te elijan y nadie quede sin respuesta.</p>
-          <div class="hero-btns fu" style="--delay:1.05s">
-            <a class="btn btn-primary btn-go" href="https://scalestudio.zite.so" target="_blank" rel="noopener"><span>Diagnóstico gratis</span><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i></a>
-            <a class="btn btn-secondary btn-ghost" href="#servicios"><span>Ver servicios</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <p class="hero-bottom fu" style="--delay:.6s">Para negocios de cualquier rubro en Chile que atienden, agendan y venden por mensajes. Hablas directo con nosotros.</p>
-  <div class="crew">
-    <figure class="c-big fu" style="--delay:.35s"><img src="media/barbara.webp" alt="Bárbara, dirección y estrategia" fetchpriority="high"><figcaption>Bárbara <span>· Estrategia</span></figcaption></figure>
-    <figure class="c-sm fu" style="--delay:.5s"><img src="media/sebastian.webp" alt="Sebastián, Meta Ads y tecnología" style="object-position:50% 20%"><figcaption>Sebastián <span>· Tecnología</span></figcaption></figure>
-    <figure class="c-sm fu" style="--delay:.65s"><img src="media/franchesca.webp" alt="Franchesca, coordinación y clientes" style="object-position:50% 25%"><figcaption>Franchesca <span>· Clientes</span></figcaption></figure>
-    <span class="crew-note fu" style="--delay:.8s"><i></i>Personas reales, a cargo de verdad</span>
-  </div>
-</section>
-
-<!-- 2. FRASE SOBRE EL VIDEO -->
-<section class="statement">
-  <div class="statement-inner">
-    <span class="counter fu">002 / 005</span>
-    <h2 class="h-big words" data-split="Son las 2:14 a.m. Tu asistente está atendiendo. Tú solo vendes." data-y="32" data-base=".15"></h2>
-    <p class="fu" style="--delay:.9s">La mayoría de los clientes le compra a quien responde primero. Tu asistente contesta con la información de tu negocio y deja la reserva, la visita o la hora lista.</p>
-  </div>
-</section>
-
-<!-- 3. SERVICIOS -->
-<section class="gray" id="servicios">
-  <span class="counter fu" style="display:block;margin-bottom:20px">003 / 005</span>
-  <div class="head-row">
-    <div class="head-left"><h2 class="h-big words" data-split="Un solo problema. Tres frentes." data-y="28" data-base=".1" data-step=".08"></h2></div>
-    <div class="head-right"><p class="fu" style="--delay:.25s">Funcionan mejor juntos, pero puedes partir por el que más te urge. Si no sabes cuál, el diagnóstico gratis te lo dice.</p></div>
-  </div>
-  <div class="cards">
-    <article class="card fu" style="--delay:.4s">
-      <div class="card-media"><video src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260513_220333_48163edc-995f-4513-9f44-48dbb07a7329.mp4" autoplay muted loop playsinline></video></div>
-      <div class="card-body">
-        <span class="tag">01 · Atender</span>
-        <p class="quote">¿Te escriben y no alcanzas a responder?</p>
-        <h3>Asistente con IA</h3>
-        <ul>
-          <li>Responde Instagram y Facebook, también de noche</li>
-          <li>Agenda horas, reservas y visitas</li>
-          <li>Sigue a quien preguntó y no agendó</li>
-          <li>Le pasa a tu equipo lo que necesita una persona</li>
-        </ul>
-        <a class="more" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Quiero mi asistente →</a>
-      </div>
-    </article>
-    <article class="card fu" style="--delay:.55s">
-      <div class="card-media"><video src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260513_221040_e6ba7c5a-864e-46e9-871e-341a176a7e3e.mp4" autoplay muted loop playsinline></video></div>
-      <div class="card-body">
-        <span class="tag">02 · Atraer</span>
-        <p class="quote">¿Te faltan clientes nuevos?</p>
-        <h3>Campañas en Meta</h3>
-        <ul>
-          <li>Campañas pensadas para tu negocio</li>
-          <li>Contenido para los anuncios</li>
-          <li>Reporte de cuánto te cuesta cada cliente</li>
-          <li>Más presupuesto solo para lo que funciona</li>
-        </ul>
-        <a class="more" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Quiero más clientes →</a>
-      </div>
-    </article>
-    <article class="card fu" style="--delay:.7s">
-      <div class="card-media"><video src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260513_221104_fb538584-5b87-495f-952e-09ddd5a1792a.mp4" autoplay muted loop playsinline></video></div>
-      <div class="card-body">
-        <span class="tag">03 · Marca</span>
-        <p class="quote">¿Eres bueno pero nadie lo sabe?</p>
-        <h3>Marca que hace que te elijan</h3>
-        <ul>
-          <li>Posicionamiento, historia y mensaje</li>
-          <li>Bio, destacadas y pilares de contenido</li>
-          <li>Guiones y contenido a cámara</li>
-          <li>Reels, carruseles e historias</li>
-        </ul>
-        <a class="more" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Quiero mi marca →</a>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- 4. SEGUNDA FRASE SOBRE EL VIDEO -->
-<section class="statement">
-  <div class="statement-inner">
-    <h2 class="h-big words" data-split="Hoy no gana el mejor. Gana el que se ve y el que responde primero." data-y="32" data-base=".1"></h2>
-    <p class="fu" style="--delay:.9s">Por eso no basta con una sola cosa: un buen perfil sin respuesta pierde clientes, y responder rápido sin que nadie te vea no trae a nadie.</p>
-  </div>
-</section>
-
-<!-- 5. CASOS -->
-<section class="gray" id="casos">
-  <span class="counter fu" style="display:block;margin-bottom:20px">004 / 005</span>
-  <div class="head-row">
-    <div class="head-left"><h2 class="h-big words" data-split="Resultados con nombre y apellido." data-y="28" data-base=".1" data-step=".1"></h2></div>
-    <div class="head-right"><p class="fu" style="--delay:.25s">Trabajamos con pocos clientes a la vez para hacerlo bien. Esto es lo que dicen, con sus palabras.</p></div>
-  </div>
-  <div class="marquee fu" style="--delay:.3s" id="marquee">
-  <div class="cases">
-    <article class="case">
-      <span class="tag">Automatización · Agenda</span>
-      <blockquote>“Estoy muy agradecido porque me solucionaron la vida. Ahora solo me preocupo de mis clientes.”</blockquote>
-      <p>Cuando se tapa un desagüe, el cliente contrata al primero que contesta. Le instalamos una automatización que responde al instante y agenda la visita.</p>
-      <div class="who"><img src="media/mmartin.webp" alt="M-Martin SPA" loading="lazy"><div><b>M-Martin SPA</b><span>Destape y limpieza de fosas</span></div></div>
-    </article>
-    <article class="case">
-      <span class="tag">Automatización · Agenda</span>
-      <blockquote>“Nos han facilitado la vida y hemos podido encontrar más clientes.”</blockquote>
-      <p>Las familias preguntan por horarios y precios a toda hora. El estudio ahora responde, agenda clases y sigue a quien todavía no se inscribe.</p>
-      <div class="who"><img src="media/trayenco.webp" alt="Estudio Rítmico Trayenco" loading="lazy"><div><b>Estudio Rítmico Trayenco</b><span>Gimnasia rítmica y danza · Temuco</span></div></div>
-    </article>
-    <article class="case">
-      <span class="tag">Marca personal · Contenido</span>
-      <blockquote>“Logré rápidamente mis primeras ventas y nunca me dejan solo.”</blockquote>
-      <p>Tomamos formatos que ya funcionan en su nicho y los adaptamos a su voz y a su oferta, listos para sus anuncios en Meta.</p>
-      <div class="who"><img src="media/lukas.webp" alt="Lukas" loading="lazy"><div><b>Lukas</b><span>Mentor de ecommerce</span></div></div>
-    </article>
-  </div>
-  </div>
-</section>
-
-<!-- 6. PROCESO + EQUIPO + PREGUNTAS -->
-<section class="gray" id="proceso" style="padding-top:20px">
-  <span class="counter fu" style="display:block;margin-bottom:20px">005 / 005</span>
-  <div class="head-row">
-    <div class="head-left"><h2 class="h-big words" data-split="Tres pasos. Cero improvisación." data-y="28" data-base=".1" data-step=".1"></h2></div>
-    <div class="head-right"><p class="fu" style="--delay:.25s">Cada decisión respaldada por números. Sabes qué estamos haciendo, por qué y cuánto cuesta.</p></div>
-  </div>
-  <div class="steps">
-    <div class="step fu" style="--delay:.3s"><span class="num">01</span><span class="pill">Gratis</span><h3>Diagnóstico</h3><p>Nos cuentas tu negocio en 14 preguntas cortas (unos 3 minutos) y te mandamos qué hacer primero y por qué. Te lo llevas aunque no trabajemos juntos.</p></div>
-    <div class="step fu" style="--delay:.45s"><span class="num">02</span><span class="pill">Construcción</span><h3>Marca, contenido y asistente</h3><p>Ordenamos tu perfil, armamos el contenido y dejamos tu asistente funcionando con la información de tu negocio.</p></div>
-    <div class="step fu" style="--delay:.6s"><span class="num">03</span><span class="pill">Crecimiento</span><h3>Anuncios y mejora continua</h3><p>Campañas en Meta, medición semanal y más presupuesto solo para lo que funciona.</p></div>
-  </div>
-
-  <div id="equipo" class="head-row" style="margin-top:96px">
-    <div class="head-left"><h2 class="h-big words" data-split="Personas reales, a cargo de verdad." data-y="28" data-base=".1" data-step=".1"></h2></div>
-    <div class="head-right"><p class="fu" style="--delay:.25s">Sin intermediarios: hablas directo con quienes piensan, crean e instalan tu sistema.</p></div>
-  </div>
-  <div class="team">
-    <figure class="member fu" style="--delay:.3s"><img src="media/barbara.webp" alt="Bárbara" loading="lazy"><figcaption><b>Bárbara</b><span>Dirección y estrategia</span></figcaption></figure>
-    <figure class="member fu" style="--delay:.45s"><img src="media/sebastian.webp" alt="Sebastián" loading="lazy"><figcaption><b>Sebastián</b><span>Meta Ads y tecnología</span></figcaption></figure>
-    <figure class="member fu" style="--delay:.6s"><img src="media/franchesca.webp" alt="Franchesca" loading="lazy"><figcaption><b>Franchesca</b><span>Coordinación y clientes</span></figcaption></figure>
-  </div>
-
-  <div id="preguntas" class="head-row" style="margin-top:96px">
-    <div class="head-left"><h2 class="h-big words" data-split="Lo que siempre nos preguntan." data-y="28" data-base=".1" data-step=".1"></h2></div>
-    <div class="head-right"><p class="fu" style="--delay:.25s">¿Tienes otra duda? La vemos en el diagnóstico.</p></div>
-  </div>
-  <div class="faq fu" style="--delay:.3s">
-    <details><summary>¿Sirve para mi rubro?<i>+</i></summary><p>Casi seguro que sí. Si tu negocio recibe mensajes, agenda horas, reservas o visitas, o le hace seguimiento a clientes, hay algo que se puede automatizar. En el diagnóstico gratis vemos tu caso y te decimos con honestidad si te conviene o no.</p></details>
-    <details><summary>¿Cuánto cuesta?<i>+</i></summary><p>Depende de lo que necesites. Después del diagnóstico gratis te mandamos una propuesta cerrada en pesos chilenos, con todo lo que incluye y sin sorpresas.</p></details>
-    <details><summary>¿Puedo contratar solo una parte?<i>+</i></summary><p>Sí. Puedes partir solo con el asistente, solo con campañas o solo con tu marca, y sumar lo demás cuando lo necesites.</p></details>
-    <details><summary>¿El asistente reemplaza a mi equipo?<i>+</i></summary><p>No. Responde al instante lo repetitivo (servicios, precios, horarios, disponibilidad) y le pasa a tu equipo las conversaciones que necesitan una persona.</p></details>
-    <details><summary>¿La publicidad en Meta va aparte?<i>+</i></summary><p>Sí. El presupuesto de anuncios se paga directo a Meta. Te ayudamos a definir un monto responsable para partir y a subirlo solo cuando los números lo justifican.</p></details>
-    <details><summary>¿Prometen ventas?<i>+</i></summary><p>No prometemos cifras. Te entregamos un sistema medido con números y lo ajustamos según lo que muestran los resultados.</p></details>
-  </div>
-</section>
-
-<!-- 7. CIERRE SOBRE EL VIDEO -->
-<section class="final">
-  <h2 class="words" data-split="Tu negocio puede verse mejor y atender mejor." data-y="36" data-base=".1"></h2>
-  <p class="fu" style="--delay:.8s">Empecemos por el diagnóstico: 14 preguntas cortas, unos 3 minutos, desde el celular. Gratis y sin compromiso.</p>
-  <div class="fu" style="--delay:.95s"><a class="btn btn-light" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Hacer mi diagnóstico gratis →</a></div>
-  <div class="mini fu" style="--delay:1.1s"><span>Diagnóstico en 3 minutos</span><span>Propuesta cerrada en CLP</span><span>Te llevas el diagnóstico igual</span></div>
-</section>
-
-<footer>
-  <span class="brand" aria-label="Scale Studio"><span class="lw">SC<svg viewBox="0 0 280 252" aria-hidden="true"><path d="M140 0 L280 252 H199 L140 140 L80 252 H0 Z"/></svg>LE</span><span class="ls">Studio</span></span>
-  <nav>
-    <a href="#servicios">Servicios</a>
-    <a href="#casos">Casos</a>
-    <a href="https://www.instagram.com/scalestudio.cl/" target="_blank" rel="noopener">Instagram</a>
-    <a href="mailto:scalestudio001@gmail.com">scalestudio001@gmail.com</a>
-  </nav>
-  <span>© 2026 Scale Studio · Hecho en Chile</span>
-</footer>
-
-<div class="scroll-ind" id="scrollInd" aria-hidden="true"><div><i></i></div></div>
-<a class="float-cta" id="floatCta" href="https://scalestudio.zite.so" target="_blank" rel="noopener"><span class="dot"></span>Diagnóstico gratis</a>
-
-<script>
-  // Cinta de testimonios: se duplica para que gire sin cortes; tocar la pausa
-  (function(){
-    var mq=document.getElementById('marquee'); if(!mq) return;
-    var tr=mq.querySelector('.cases');
-    // 4 vueltas de las mismas tarjetas: la mitad siempre es más ancha que la pantalla
-    var orig=[].slice.call(tr.children);
-    for(var r=0;r<3;r++) orig.forEach(function(c){ var k=c.cloneNode(true); k.setAttribute('aria-hidden','true'); tr.appendChild(k); });
-    mq.addEventListener('touchstart',function(){ mq.classList.toggle('paused'); },{passive:true});
-  })();
-
-  // Partir títulos en palabras que suben una por una (como el template)
-  document.querySelectorAll('[data-split]').forEach(function(el){
-    var base=parseFloat(el.dataset.base||.15), step=parseFloat(el.dataset.step||.08), y=el.dataset.y||32;
-    el.dataset.split.split(' ').forEach(function(w,i){
-      var s=document.createElement('span');
-      s.className='fu'; s.textContent=w;
-      s.style.setProperty('--delay',(base+i*step).toFixed(2)+'s');
-      s.style.setProperty('--y',y+'px');
-      el.appendChild(s);
-    });
-  });
-
-  // Aparecer al entrar en pantalla
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  },{threshold:.2});
-  // La portada y la barra se animan solas con CSS; el resto al entrar en pantalla
-  document.querySelectorAll('.fu').forEach(function(el){
-    if(!el.closest('nav, .hero')) io.observe(el);
-  });
-
-  // Barra, indicador y botón flotante según el scroll
-  var nav=document.getElementById('nav'), ind=document.getElementById('scrollInd'), cta=document.getElementById('floatCta');
-  function onScroll(){
-    var y=window.scrollY, h=window.innerHeight;
-    nav.classList.toggle('solid', y>10);
-    ind.style.opacity = y>40 ? 0 : 1;
-    cta.classList.toggle('show', y>h*0.9);
-  }
-  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
-
-  // Si el celular no partió el video solo, intentarlo de nuevo al volver o al tocar
-  function playAll(){ document.querySelectorAll('video').forEach(function(v){ if(v.paused){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); } }); }
-  document.addEventListener('visibilitychange',function(){ if(!document.hidden) playAll(); });
-  window.addEventListener('touchstart',playAll,{once:true,passive:true});
-</script>
-</body>
-</html>
+:root{--acc:#E8794C;--cr:#E1E0CC;--mut:#A3A196;--line:rgba(225,224,204,.17)}
+body{background:#000;color:var(--cr);font-family:"Almarai",sans-serif;font-size:17px;line-height:1.55}
+.w{max-width:1440px;margin:0 auto;padding:0 clamp(16px,3.2vw,46px)}.it,.sp .em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em}.sp .em{font-size:1.08em}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--cr);color:#000;border-radius:99px;padding:5px 5px 5px 22px;font-weight:700;font-size:16px;line-height:1.2;white-space:nowrap;transition:gap .35s}.btn i{width:42px;height:42px;border-radius:50%;background:#000;color:var(--cr);display:grid;place-items:center;transition:transform .35s}.btn svg{width:17px;fill:none;stroke:currentColor;stroke-width:1.7}.btn:hover{gap:18px}.btn:hover i{transform:scale(1.08)}.sheet .btn{padding:17px}
+.hero{height:100svh;min-height:600px;padding:clamp(10px,1.6vw,24px)}.fr{position:relative;height:100%;border-radius:clamp(18px,2.2vw,32px);overflow:hidden;background:#1a1510}.fr>video,.ph>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.gr{position:absolute;inset:0;opacity:.55;mix-blend-mode:overlay;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}.fr:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.3),transparent 32%,transparent 42%,rgba(0,0,0,.78))}
+#inicio .fr:after{background:radial-gradient(ellipse 48% 78% at 100% 88%,rgba(0,0,0,.82) 35%,transparent),linear-gradient(rgba(0,0,0,.3),transparent 32%,transparent 42%,rgba(0,0,0,.78))}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:center;pointer-events:none}nav>div{pointer-events:auto;background:#000;border-radius:0 0 26px 26px;padding:12px 30px 14px;display:flex;gap:clamp(20px,3vw,46px);align-items:center;font-size:15px}nav a{color:rgba(225,224,204,.82);transition:color .3s}nav a:hover{color:#fff}nav .logo{color:var(--cr);font-size:18px}nav .cta{color:var(--acc);font-weight:700}
+.sheet{background:rgba(0,0,0,.7)}.sh-in{background:#161613}
+.big{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:0 clamp(16px,2.6vw,42px) clamp(20px,2.4vw,36px);display:grid;grid-template-columns:8.2fr 4fr;gap:24px;align-items:end}
+.wm{font-family:"Inter Tight",sans-serif;font-weight:500;font-size:min(23.6vw,54vh);line-height:.74;letter-spacing:-.065em;display:flex;align-items:baseline;margin-left:-.035em}.wm svg{height:.722em;width:.8em;fill:var(--acc);margin:0 .01em 0 .035em}.wm>*{display:inline-block}.js .wm>*{animation:up 1.1s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*.09s)}@keyframes up{from{transform:translateY(.35em);opacity:0}}
+.big h1{font-size:clamp(27px,2.5vw,39px);line-height:1.06;letter-spacing:-.025em}.big h1 .em{color:#fff}.big p{margin:14px 0 20px;font-size:clamp(15.5px,1.15vw,17px);line-height:1.45;color:rgba(225,224,204,.9)}
+.sec{padding:clamp(80px,9vw,140px) 0;position:relative}.h2{font-size:clamp(35px,4.9vw,74px);line-height:1.02;letter-spacing:-.035em;max-width:13.5em}
+.abt{background:#101010;border-radius:clamp(18px,2.2vw,32px);padding:clamp(70px,10vw,150px) 22px;text-align:center}.abt .h2{margin:0 auto;max-width:12.5em}.lit{max-width:33em;margin:clamp(30px,4vw,54px) auto 0;font-size:clamp(18px,1.6vw,23px);line-height:1.5}.js .lit span{opacity:.22;transition:opacity .25s linear}.js .lit span.on{opacity:1}
+.feat{position:relative}.feat:before{content:"";position:absolute;inset:0;opacity:.13;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");-webkit-mask:linear-gradient(transparent,#000 25%,#000 70%,transparent);mask:linear-gradient(transparent,#000 25%,#000 70%,transparent);pointer-events:none}.fgrid{position:relative;display:grid;grid-template-columns:1.05fr 1fr 1fr 1fr;gap:8px;margin-top:clamp(34px,4.5vw,64px)}.ph,.fc{border-radius:18px;overflow:hidden;position:relative;min-height:540px}.ph b{position:absolute;z-index:2;left:24px;right:24px;bottom:24px;font-weight:400;font-size:27px;line-height:1.12;letter-spacing:-.02em}.ph:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.fc{background:#212121;padding:26px;display:flex;flex-direction:column;transition:background .4s,opacity .9s var(--d,0s),transform .9s cubic-bezier(.16,1,.3,1) var(--d,0s)}.fc:hover{background:#2A2926}.fc .k{color:var(--acc);font-weight:700;font-size:15px}.fc h3{font-size:clamp(25px,2vw,31px);line-height:1.1;letter-spacing:-.025em;margin:12px 0 26px}.fc li{display:flex;gap:11px;padding:7px 0;line-height:1.38;font-size:16px;color:#C6C4B6}.fc li svg{width:17px;height:17px;flex:none;margin-top:3px;fill:none;stroke:var(--acc);stroke-width:1.9}.fc .go{margin-top:auto;padding-top:24px;font-weight:700;display:flex;gap:9px;align-items:center}.fc .go svg,.wk .go svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.8;transform:rotate(-45deg);transition:transform .35s}.fc .go:hover svg,.wk:hover .go svg{transform:none}
+.night{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;position:relative}.night p.l{margin-top:24px;max-width:29em;color:#C6C4B6;font-size:19px}.night .chat{margin:0 auto;background:#191916;box-shadow:0 0 120px rgba(232,121,76,.2)}.m.in{background:#2C2B27}.m.out{background:var(--cr);color:#111}.ok{color:var(--acc)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:clamp(34px,4.5vw,64px);padding:0 max(clamp(16px,3.2vw,46px),calc((100vw - 1440px)/2 + 46px)) 20px;scrollbar-color:#55534a transparent;scroll-padding-left:max(clamp(16px,3.2vw,46px),calc((100vw - 1440px)/2 + 46px))}.wk{flex:0 0 min(780px,84vw);scroll-snap-align:start}.wk .im{border-radius:20px;overflow:hidden}.wk img{width:100%;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}.wk:hover img{transform:scale(1.03)}.wk .cp{display:grid;grid-template-columns:1fr 1.25fr;gap:8px 30px;margin-top:20px}.wk h3{font-size:25px;line-height:1.12;letter-spacing:-.02em}.wk h3 small{display:block;font-size:15px;letter-spacing:0;line-height:1.3;color:var(--acc);font-weight:700;margin-bottom:7px}.big p b{font-weight:700;color:var(--cr);display:block;margin-bottom:6px}.wk p{color:var(--mut);font-size:16px}.wk .go{display:flex;gap:9px;align-items:center;font-weight:700}
+.qs{margin-top:clamp(34px,4.5vw,64px)}.q{display:grid;grid-template-columns:1fr 2.1fr;gap:20px 50px;padding:clamp(30px,3.6vw,52px) 0;border-top:1px solid var(--line);align-items:start}.q blockquote{font-size:clamp(28px,3.5vw,54px);line-height:1.07}.who{display:flex;gap:16px;align-items:center;line-height:1.35}.who img{width:64px;height:64px;border-radius:14px;object-fit:cover}.who span{display:block;color:var(--mut);font-size:15px}
+.tm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:clamp(34px,4.5vw,64px)}.tm figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5}.tm img{width:100%;height:100%;object-fit:cover}.tm figure:nth-child(2) img{transform:scale(1.24);transform-origin:48% 22%}.tm figure:nth-child(3) img{transform:scale(1.12);transform-origin:88% 22%}.tm figure:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.85))}.tm figcaption{position:absolute;z-index:2;left:22px;bottom:20px;right:16px;line-height:1.35}.tm b{display:block;font-weight:400;font-size:28px;letter-spacing:-.02em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:clamp(34px,4.5vw,64px)}.st{background:#101010;border-radius:18px;padding:28px;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}.st .n{font-size:84px;line-height:.8;color:var(--acc)}.st h3{font-size:25px;line-height:1.14;letter-spacing:-.02em;margin-bottom:10px}.st p{color:#B5B3A6;font-size:16.5px}.st:first-child{background:var(--cr);color:#111}.st:first-child .n{color:#B94F28}.st:first-child p{color:#3d3c35}
+.fq{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}.fq details p{color:#B5B3A6}
+.end{padding-top:0}.end .fr{height:auto;min-height:min(88vh,860px);display:flex;align-items:flex-end}.end .fr>video{object-position:50% 35%}.end .fr:after{background:linear-gradient(90deg,rgba(0,0,0,.62) 20%,transparent 78%),linear-gradient(transparent 20%,rgba(0,0,0,.8))}.end .tx{position:relative;z-index:3;padding:clamp(24px,4.4vw,68px);padding-top:260px}.end .h2{font-size:clamp(40px,6.2vw,96px);max-width:10em}.end p{max-width:31em;margin:22px 0 28px;font-size:18.5px}
+footer{padding:0 0 74px}footer .w{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;font-size:15.5px}footer .c{margin-left:auto;color:var(--mut)}
+@media(max-width:1080px){.fgrid{grid-template-columns:1fr 1fr}.ph,.fc{min-height:430px}}
+@media(max-width:860px){#inicio .fr:after{background:linear-gradient(rgba(0,0,0,.3),transparent 22%,rgba(0,0,0,.42) 42%,rgba(0,0,0,.66) 60%,rgba(0,0,0,.88))}.end .fr:after{background:linear-gradient(transparent 12%,rgba(0,0,0,.62) 42%,rgba(0,0,0,.88))}nav>div{gap:26px;padding:12px 24px 14px}.big{grid-template-columns:1fr;gap:26px}.big>div:last-child{order:-1}.wm{font-size:29vw}.big h1{font-size:clamp(31px,8.6vw,44px)}.night,.fq,.steps{grid-template-columns:1fr}.st{min-height:0}.q{grid-template-columns:1fr}.q .who{order:2}.wk .cp{grid-template-columns:1fr}footer .c{margin-left:0}}
+@media(max-width:600px){.tm{grid-template-columns:1fr}.tm figure{aspect-ratio:1}.fgrid{grid-template-columns:1fr}.fc{min-height:0}.ph{min-height:380px}.fr>video{object-position:62% 50%}}
+@media(prefers-reduced-motion:reduce){.js .wm>*{animation:none}.js .lit span{opacity:1}}
+</style></head><body>
+<nav><div><a class="logo" href="#inicio" aria-label="Scale Studio, inicio"><span class="lw">SC<svg viewBox="0 0 280 252" aria-hidden="true"><path d="M140 0 L280 252 H199 L140 140 L80 252 H0 Z"/></svg>LE</span><span class="ls">Studio</span></a><a class="deskl" href="#servicios">Servicios</a><a class="deskl" href="#trabajos">Trabajos</a><a class="deskl" href="#proceso">Cómo trabajamos</a><a class="deskl" href="#equipo">Equipo</a><a class="deskl" href="#preguntas">Preguntas</a><a class="cta deskl" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Diagnóstico gratis</a><button class="mbtn" type="button" aria-expanded="false">Menú</button></div></nav>
+<section class="hero" id="inicio"><div class="fr"><video autoplay muted loop playsinline poster="media/isla.jpg" aria-hidden="true"><source src="media/isla-celular.mp4" type="video/mp4" media="(max-width:860px)"><source src="media/isla.mp4" type="video/mp4"></video><div class="gr"></div><div class="big"><div class="wm" aria-hidden="true"><span style="--i:0">S</span><span style="--i:1">C</span><svg viewBox="0 0 280 252" style="--i:2"><path d="M140 0 L280 252 H199 L140 140 L80 252 H0 Z"/></svg><span style="--i:3">L</span><span style="--i:4">E</span></div><div><h1 class="sp" style="--d:.45s">Eres bueno en lo tuyo. <em>Que se note.</em></h1><p class="rv" style="--d:.7s"><b>Asistentes con IA, campañas en Meta y marca personal para negocios en Chile.</b> Nos hacemos cargo de que te encuentren, te elijan y nadie quede sin respuesta.</p><div class="rv" style="--d:.85s"><a class="btn" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Diagnóstico gratis<i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i></a></div></div></div></div></section>
+<section class="w"><div class="abt"><h2 class="h2 sp">Hoy no gana el mejor. <em>Gana el que se ve</em> y el que responde primero.</h2><p class="lit">Un buen perfil sin respuesta pierde clientes, y responder rápido sin que nadie te vea no trae a nadie. Por eso trabajamos las dos cosas juntas, con pocos clientes a la vez, para hacerlo bien.</p></div></section>
+<section class="sec feat" id="servicios"><div class="w"><h2 class="h2 sp" style="position:relative">Un solo problema. <em>Tres frentes.</em></h2><div class="fgrid"><div class="ph rv"><video class="lz" muted loop playsinline preload="none" poster="media/rosas.jpg" aria-hidden="true"><source src="media/rosas.mp4" type="video/mp4"></video><b>Tú descansas. Tu negocio sigue atendiendo.</b></div><article class="fc rv" style="--d:0.12s"><span class="k">Asistente con IA</span><h3>¿Te escriben y no alcanzas a responder?</h3><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Responde Instagram y Facebook, también de noche</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Agenda horas, reservas y visitas</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Le vuelve a escribir a quien preguntó y no agendó</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Le pasa a tu equipo los mensajes que debe responder una persona</li></ul><a class="go" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Quiero mi asistente<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></article><article class="fc rv" style="--d:0.24s"><span class="k">Campañas en Meta</span><h3>¿Te faltan clientes nuevos?</h3><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Campañas pensadas para tu negocio</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Contenido para los anuncios</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Reporte de cuánto te cuesta cada cliente</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Más presupuesto solo para lo que funciona</li></ul><a class="go" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Quiero más clientes<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></article><article class="fc rv" style="--d:0.36s"><span class="k">Marca que hace que te elijan</span><h3>¿Eres bueno pero nadie lo sabe?</h3><ul><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Posicionamiento, historia y mensaje</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Bio, destacadas y pilares de contenido</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Guiones y contenido a cámara</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Reels, carruseles e historias</li></ul><a class="go" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Quiero mi marca<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></article></div></div></section>
+<section class="sec" style="padding-top:20px"><div class="w night"><div><h2 class="h2 sp">Son las <br>2:14 a.m. <em>Tu asistente está atendiendo.</em></h2><p class="l rv">Contesta con la información de tu negocio y deja la reserva, la visita o la hora lista. Tú solo vendes.</p></div><div class="chat rv" role="img" aria-label="Ejemplo de conversación: a las 2:14 de la mañana el asistente responde y deja la hora agendada">
+<div class="ch-top"><b>Mensajes de Instagram</b><span>2:14 a.m.</span></div>
+<p class="m in">Hola, ¿tienen hora esta semana?</p>
+<p class="m out">¡Hola! Sí. Me queda jueves a las 11:00 o viernes a las 16:30. ¿Cuál te acomoda?</p>
+<p class="m in">El jueves porfa</p>
+<p class="m out">Listo, quedaste para el jueves a las 11:00.</p>
+<p class="ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Hora agendada</p>
+<small>Conversación de ejemplo</small></div></div></section>
+<section class="sec" id="trabajos"><div class="w"><h2 class="h2 sp">Trabajos que puedes <em>abrir y probar.</em></h2></div><div class="rail" tabindex="0" aria-label="Trabajos, desliza hacia el lado"><a class="wk" href="https://demo-alma-libre.vercel.app" target="_blank" rel="noopener"><div class="im"><img src="media/trabajo-alma-libre.jpg" alt="Alma Libre" loading="lazy"></div><div class="cp"><h3><small>Cliente · Página de lanzamiento</small>Alma Libre</h3><div><p>Página para lanzar el mazo de 56 cartas de Caro Lara, con lista de espera por Instagram.</p><span class="go" style="margin-top:12px">Ver la página<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></div></a><a class="wk" href="https://demo.scalestudio.cl" target="_blank" rel="noopener"><div class="im"><img src="media/trabajo-pacientes-vuelven.jpg" alt="Pacientes que vuelven" loading="lazy"></div><div class="cp"><h3><small>Demo con clínica ficticia</small>Pacientes que vuelven</h3><div><p>La clínica pone un QR en la recepción. El paciente deja su correo y le avisamos cuando le toca su próximo control.</p><span class="go" style="margin-top:12px">Probar la demo<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></div></a><a class="wk" href="https://calculadora.scalestudio.cl" target="_blank" rel="noopener"><div class="im"><img src="media/trabajo-calculadora.jpg" alt="Calculadora de pacientes perdidos" loading="lazy"></div><div class="cp"><h3><small>Herramienta propia · Clínicas</small>Calculadora de pacientes perdidos</h3><div><p>La clínica mueve sus números y ve cuánta plata se le va por no responder Instagram a tiempo.</p><span class="go" style="margin-top:12px">Usar la calculadora<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></div></a></div></section>
+<section class="sec"><div class="w"><h2 class="h2 sp">Lo que dicen <em>nuestros clientes.</em></h2><div class="qs"><article class="q rv"><div class="who"><img src="media/mmartin.webp" alt="M-Martin SPA" loading="lazy"><div>M-Martin SPA<span>Destape y limpieza de fosas</span></div></div><blockquote class="it">“Estoy muy agradecido porque me solucionaron la vida. Ahora solo me preocupo de mis clientes.”</blockquote></article><article class="q rv"><div class="who"><img src="media/trayenco.webp" alt="Estudio Rítmico Trayenco" loading="lazy"><div>Estudio Rítmico Trayenco<span>Gimnasia rítmica y danza, Temuco</span></div></div><blockquote class="it">“Nos han facilitado la vida y hemos podido encontrar más clientes.”</blockquote></article><article class="q rv"><div class="who"><img src="media/lukas.webp" alt="Lukas" loading="lazy"><div>Lukas<span>Mentor de ecommerce</span></div></div><blockquote class="it">“Logré rápidamente mis primeras ventas y nunca me dejan solo.”</blockquote></article></div></div></section>
+<section class="sec" id="equipo" style="padding-top:20px"><div class="w"><h2 class="h2 sp">Personas reales, <em>a cargo de verdad.</em></h2><div class="tm"><figure class="rv" style="--d:0.0s"><img src="media/barbara.webp" alt="Bárbara" style="object-position:50% 22%" loading="lazy"><figcaption><b>Bárbara</b>Dirección y estrategia</figcaption></figure><figure class="rv" style="--d:0.1s"><img src="media/sebastian.webp" alt="Sebastián" style="object-position:50% 20%" loading="lazy"><figcaption><b>Sebastián</b>Meta Ads y tecnología</figcaption></figure><figure class="rv" style="--d:0.2s"><img src="media/franchesca.webp" alt="Franchesca" style="object-position:50% 30%" loading="lazy"><figcaption><b>Franchesca</b>Coordinación y clientes</figcaption></figure></div></div></section>
+<section class="sec" id="proceso"><div class="w"><h2 class="h2 sp">Tres pasos. <em>Cero improvisación.</em></h2><div class="steps"><div class="st rv" style="--d:0.0s"><span class="n it">1</span><div><h3>Diagnóstico gratis</h3><p>Nos cuentas tu negocio en 14 preguntas cortas y te mandamos qué hacer primero y por qué. Te lo llevas aunque no trabajemos juntos.</p></div></div><div class="st rv" style="--d:0.1s"><span class="n it">2</span><div><h3>Marca, contenido y asistente</h3><p>Ordenamos tu perfil, armamos el contenido y dejamos tu asistente funcionando con la información de tu negocio.</p></div></div><div class="st rv" style="--d:0.2s"><span class="n it">3</span><div><h3>Anuncios y mejora continua</h3><p>Campañas en Meta, medición semanal y más presupuesto solo para lo que funciona.</p></div></div></div></div></section>
+<section class="sec" id="preguntas"><div class="w fq"><h2 class="h2 sp">Lo que siempre <em>nos preguntan.</em></h2><div class="rv"><details><summary><span>¿Sirve para mi rubro?</span><i aria-hidden="true"></i></summary><p>Casi seguro que sí. Si tu negocio recibe mensajes, agenda horas, reservas o visitas, o le hace seguimiento a clientes, hay algo que se puede automatizar. En el diagnóstico gratis vemos tu caso y te decimos con honestidad si te conviene o no.</p></details><details><summary><span>¿Cuánto cuesta?</span><i aria-hidden="true"></i></summary><p>Depende de lo que necesites. Después del diagnóstico gratis te mandamos una propuesta cerrada en pesos chilenos, con todo lo que incluye y sin sorpresas.</p></details><details><summary><span>¿Puedo contratar solo una parte?</span><i aria-hidden="true"></i></summary><p>Sí. Puedes partir solo con el asistente, solo con campañas o solo con tu marca, y sumar lo demás cuando lo necesites.</p></details><details><summary><span>¿El asistente reemplaza a mi equipo?</span><i aria-hidden="true"></i></summary><p>No. Responde al instante lo repetitivo (servicios, precios, horarios, disponibilidad) y le pasa a tu equipo las conversaciones que necesitan una persona.</p></details><details><summary><span>¿La publicidad en Meta va aparte?</span><i aria-hidden="true"></i></summary><p>Sí. El presupuesto de anuncios se paga directo a Meta. Te ayudamos a definir un monto responsable para partir y a subirlo solo cuando los números lo justifican.</p></details><details><summary><span>¿Prometen ventas?</span><i aria-hidden="true"></i></summary><p>No prometemos cifras. Te entregamos un sistema medido con números y lo ajustamos según lo que muestran los resultados.</p></details></div></div></section>
+<section class="end hero" style="height:auto"><div class="fr"><video class="lz" muted loop playsinline preload="none" poster="media/isla.jpg" aria-hidden="true"><source src="media/isla-celular.mp4" type="video/mp4" media="(max-width:860px)"><source src="media/isla.mp4" type="video/mp4"></video><div class="gr"></div><div class="tx"><h2 class="h2 sp">Tu negocio puede verse mejor <em>y atender mejor.</em></h2><p class="rv">Empecemos por el diagnóstico: 14 preguntas cortas, unos 3 minutos, desde el celular. Gratis y sin compromiso.</p><div class="rv"><a class="btn" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Hacer mi diagnóstico<i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></i></a></div></div></div></section>
+<footer><div class="w"><span class="logo"><span class="lw">SC<svg viewBox="0 0 280 252" aria-hidden="true"><path d="M140 0 L280 252 H199 L140 140 L80 252 H0 Z"/></svg>LE</span><span class="ls">Studio</span></span><a href="https://www.instagram.com/scalestudio.cl/" target="_blank" rel="noopener">Instagram</a><a href="mailto:scalestudio001@gmail.com">scalestudio001@gmail.com</a><span class="c">© 2026 Scale Studio, hecho en Chile</span></div></footer>
+<div class="sheet" role="dialog" aria-label="Menú"><div class="sh-in"><button class="x" type="button">Cerrar</button><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#proceso">Cómo trabajamos</a><a href="#equipo">Equipo</a><a href="#preguntas">Preguntas</a><a class="btn" href="https://scalestudio.zite.so" target="_blank" rel="noopener">Diagnóstico gratis</a></div></div>
+<script>var R=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.sp').forEach(function(e){var i=0;[].slice.call(e.childNodes).forEach(function(n){var em=n.nodeType==1&&n.tagName=='EM';if(n.nodeType==3||em){var f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){f.append(' ');return}var s=document.createElement('span');s.textContent=w;if(em)s.className='em';s.style.setProperty('--i',i++);f.append(s)});n.replaceWith(f)}})});
+var io=new IntersectionObserver(function(x){x.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});document.querySelectorAll('.rv,.sp').forEach(function(e){io.observe(e)});
+var sh=document.querySelector('.sheet');function tg(o){sh.classList.toggle('on',o);document.body.style.overflow=o?'hidden':'';document.querySelector('.mbtn').setAttribute('aria-expanded',o);[].slice.call(document.body.children).forEach(function(e){if(e!=sh&&e.tagName!='SCRIPT')e.inert=o})}
+document.querySelector('.mbtn').onclick=function(){tg(true);sh.querySelector('.x').focus()};sh.onclick=function(e){if(e.target==sh||e.target.closest('a,.x')){tg(false);if(!e.target.closest('a'))document.querySelector('.mbtn').focus()}};addEventListener('keydown',function(e){if(e.key=='Escape'&&sh.classList.contains('on')){tg(false);document.querySelector('.mbtn').focus()}});
+var vs=[].slice.call(document.querySelectorAll('video'));var vo=new IntersectionObserver(function(x){x.forEach(function(e){var v=e.target;if(e.isIntersecting&&!R){var p=v.play();p&&p.catch(function(){})}else v.pause()})},{rootMargin:'200px'});vs.forEach(function(v){vo.observe(v)});addEventListener('touchstart',function(){if(!R)vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)v.play().catch(function(){})})},{once:true,passive:true});
+var L=document.querySelector('.lit');L.innerHTML=L.textContent.split(' ').map(function(w){return '<span>'+w+'</span>'}).join(' ');var ls=L.children;function lit(){var b=L.getBoundingClientRect(),p=(innerHeight*.86-b.top)/(innerHeight*.42+b.height);for(var i=0;i<ls.length;i++)ls[i].classList.toggle('on',i/ls.length<p)}addEventListener('scroll',lit,{passive:true});lit();
+var lz=[].slice.call(document.querySelectorAll('video')),qm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(qm)lz.forEach(function(v){v.autoplay=false;v.pause()});else if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.play().catch(function(){});else e.target.pause()})},{rootMargin:'200px'});lz.forEach(function(v){vo.observe(v)})}</script></body></html>
